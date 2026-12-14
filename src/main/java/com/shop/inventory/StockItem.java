@@ -1,7 +1,7 @@
 package com.shop.inventory;
 
 /**
- * Quantity on hand for one SKU in one warehouse.
+ * Quantity on hand for one SKU in one warehouse, reserved units excluded (DS-10 v2 text change).
  */
 public class StockItem {
 
